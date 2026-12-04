@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 23.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 63.12 63.12" style="enable-background:new 0 0 63.12 63.12;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:url(#SVGID_1_);}
+</style>
+<g>
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="-1.171515e-05" y1="31.5611" x2="63.1222" y2="31.5611">
+		<stop  offset="0" style="stop-color:#E200FF"/>
+		<stop  offset="0.1727" style="stop-color:#DC00FF"/>
+		<stop  offset="0.4111" style="stop-color:#CA00FF"/>
+		<stop  offset="0.6876" style="stop-color:#AD00FF"/>
+		<stop  offset="0.9908" style="stop-color:#8400FF"/>
+		<stop  offset="1" style="stop-color:#8300FF"/>
+	</linearGradient>
+	<path class="st0" d="M31.56,7C45.1,7,56.12,18.02,56.12,31.56S45.1,56.12,31.56,56.12C18.02,56.12,7,45.1,7,31.56S18.02,7,31.56,7
+		 M31.56,0C14.13,0,0,14.13,0,31.56s14.13,31.56,31.56,31.56s31.56-14.13,31.56-31.56S48.99,0,31.56,0L31.56,0z"/>
+</g>
+</svg>
